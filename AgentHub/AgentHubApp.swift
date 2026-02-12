@@ -2,7 +2,7 @@
 //  AgentHubApp.swift
 //  AgentHub
 //
-//  Created by Jonathan Salama on 11/25/25.
+//  Created by Jonathan Salama on 11/26/25.
 //
 
 import SwiftUI
