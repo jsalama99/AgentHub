@@ -1,0 +1,30 @@
+{
+    "UserAgent": "aws-amplify/cli",
+    "Version": "0.1.0",
+    "IdentityManager": {
+        "Default": {}
+    },
+    "CredentialsProvider": {
+        "CognitoIdentity": {
+            "Default": {
+                "PoolId": "us-east-1:b0efb9c2-73b8-41fb-867b-aefdaf5568ac",
+                "Region": "us-east-1"
+            }
+        }
+    },
+    "CognitoUserPool": {
+        "Default": {
+            "PoolId": "us-east-1_XJ8ik4xkp",
+            "AppClientId": "1e2n51ojedu7ukji46r1lrj2li",
+            "Region": "us-east-1"
+        }
+    },
+    "AppSync": {
+        "Default": {
+            "ApiUrl": "https://wc4qwrcgrnbdzn4u56nwjqnli4.appsync-api.us-east-1.amazonaws.com/graphql",
+            "Region": "us-east-1",
+            "AuthMode": "API_KEY",
+            "ApiKey": "da2-crgwhbyfobgjdk2vr25meymhl4"
+        }
+    }
+}

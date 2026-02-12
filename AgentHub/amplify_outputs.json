@@ -1,0 +1,34 @@
+{
+    "$schema": "https://raw.githubusercontent.com/aws-amplify/amplify-backend/main/packages/client-config/src/client-config-schema/schema_v1.json",
+    "version": "1",
+    "auth": {
+        "user_pool_id": "us-east-1_XJ8ik4xkp",
+        "user_pool_client_id": "1e2n51ojedu7ukji46r1lrj2li",
+        "aws_region": "us-east-1",
+        "identity_pool_id": "us-east-1:b0efb9c2-73b8-41fb-867b-aefdaf5568ac",
+        "password_policy": {
+            "min_length": 8,
+            "require_lowercase": false,
+            "require_uppercase": false,
+            "require_numbers": false,
+            "require_symbols": false
+        },
+        "standard_required_attributes": [
+            "email"
+        ],
+        "username_attributes": [],
+        "user_verification_types": [
+            "email"
+        ],
+        "unauthenticated_identities_enabled": true
+    },
+    "data": {
+        "url": "https://wc4qwrcgrnbdzn4u56nwjqnli4.appsync-api.us-east-1.amazonaws.com/graphql",
+        "aws_region": "us-east-1",
+        "default_authorization_type": "API_KEY",
+        "api_key": "da2-crgwhbyfobgjdk2vr25meymhl4",
+        "authorization_types": [
+            "API_KEY"
+        ]
+    }
+}
